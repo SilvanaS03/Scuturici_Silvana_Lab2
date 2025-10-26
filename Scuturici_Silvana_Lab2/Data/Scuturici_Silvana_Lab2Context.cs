@@ -17,6 +17,7 @@ namespace Scuturici_Silvana_Lab2.Data
         public DbSet<Scuturici_Silvana_Lab2.Pages.Models.Book> Book { get; set; } = default!;
         public DbSet<Scuturici_Silvana_Lab2.Pages.Models.Publisher> Publisher { get; set; } = default!;
         public DbSet<Author> Author { get; set; } = default!;
+        public DbSet<Scuturici_Silvana_Lab2.Pages.Models.Category> Category { get; set; } = default!;
 
     }
 }
