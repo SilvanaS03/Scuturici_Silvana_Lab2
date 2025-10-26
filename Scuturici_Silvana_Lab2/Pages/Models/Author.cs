@@ -1,0 +1,13 @@
+﻿namespace Scuturici_Silvana_Lab2.Pages.Models
+{
+    public class Author
+    {
+        public int ID { get; set; }
+        public string FirstName { get; set; } = string.Empty;
+        public string LastName { get; set; } = string.Empty;
+
+        // util pentru afișare în liste
+        public string FullName => $"{FirstName} {LastName}";
+        public ICollection<Book>? Books { get; set; }
+    }
+}
